@@ -132,17 +132,21 @@ h2 {
 .trio .right { --x: 74%; --r: 8deg; }
 .trio .side { transform: translate(var(--x), 3%) rotate(var(--r)) scale(0.86); }
 
+/* Tied to scroll position, so the pieces drift into place with the glide instead of after it. */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .trio .side { animation: fan linear both; animation-timeline: --screen; animation-range: entry 30% entry 100%; }
+    .trio .side, .trio .main, .app .copy { animation: fan linear both; animation-timeline: --screen; animation-range: entry 25% entry 100%; will-change: transform; }
+    .trio .main { animation-name: rise; }
+    .app .copy { animation-name: drift; }
   }
 }
 
-@keyframes fan {
-  from { transform: translate(0, 3%) rotate(0deg) scale(0.86); }
-}
+@keyframes fan { from { transform: translate(0, 14%) rotate(0deg) scale(0.8); } }
+@keyframes rise { from { transform: translateY(8%) scale(0.94); } }
+@keyframes drift { from { transform: translateY(70px); opacity: 0; } }
 
 .cities {
+  will-change: transform;
   --fade: linear-gradient(to right, transparent 42%, #000 75%);
   position: absolute;
   z-index: -1;
@@ -169,6 +173,7 @@ h2 {
   width: max(80vw, 900px);
   aspect-ratio: 1;
   transform: translate(-50%, -50%);
+  will-change: transform; /* own layer: painted once, then only moved */
   background: repeating-radial-gradient(circle closest-side, transparent 0 11.6%, rgb(255 255 255 / 0.22) 11.7% 11.9%, transparent 12%);
   -webkit-mask-image: var(--fade);
   mask-image: var(--fade);
