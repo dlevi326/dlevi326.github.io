@@ -1,7 +1,7 @@
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-for (const video of document.querySelectorAll('.phone video')) {
-  const button = video.parentElement.querySelector('.toggle');
+for (const video of document.querySelectorAll('.app video')) {
+  const button = video.closest('.app').querySelector('.toggle');
   let wantsPlay = !reducedMotion;
 
   const sync = async (visible) => {
