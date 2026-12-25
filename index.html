@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>David Levi</title>
   <meta name="description" content="I build apps for fun.">
+  <meta name="color-scheme" content="light dark">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -13,38 +14,59 @@
     <header class="hero">
       <h1>David Levi</h1>
       <p class="tagline">I build apps for fun.</p>
-      <nav class="links" aria-label="Contact and profiles">
-        <a href="https://github.com/dlevi326">GitHub</a>
+      <nav class="hero-apps" aria-label="Apps">
+        <a href="#capitals-quiz"><img src="media/cq-icon.webp" alt="" width="128" height="128"><span>Capitals Quiz</span></a>
+        <a href="#wiki-near-me"><img src="media/wnm-icon.webp" alt="" width="128" height="128"><span>Wiki Near Me</span></a>
       </nav>
     </header>
 
-    <section class="projects" aria-label="Projects">
-      <!-- CapitalsQuiz -->
-      <article class="card">
-        <h2>CapitalsQuiz</h2>
-        <p>Master world geography through adaptive quizzes. A smart algorithm
-          focuses on your weakest capitals across all 194 countries — all on
-          your device, no accounts, no tracking.</p>
-        <div class="card-links">
-          <a class="secondary" href="https://github.com/dlevi326/CapitalsQuiz">GitHub</a>
+    <section class="app app-cq" id="capitals-quiz" aria-labelledby="cq-title">
+      <div class="lead">
+        <div class="copy">
+          <h2 id="cq-title">Capitals Quiz</h2>
+          <p class="pitch">Learn every capital in the world.</p>
+          <p>Quick quizzes on all 194 countries. The app keeps track of the ones you miss and brings them back until they stick.</p>
+          <a class="badge" href="https://apps.apple.com/us/app/capitals-quiz/id6757124789"><img src="media/app-store.svg" alt="Download Capitals Quiz on the App Store" width="180" height="60"></a>
+          <p class="fine">Free for iPhone. <a href="/CapitalsQuiz/privacy.html">Privacy</a> <a href="https://github.com/dlevi326/CapitalsQuiz">Source code</a></p>
         </div>
-      </article>
+        <div class="phone">
+          <video poster="media/cq-poster.webp" data-src="media/cq.mp4" width="600" height="1304" muted loop playsinline preload="none" aria-label="Answering questions in Capitals Quiz"></video>
+          <button class="toggle" type="button" hidden>Pause</button>
+        </div>
+      </div>
+      <ul class="shots">
+        <li><img src="media/cq-question.webp" alt="A question asking for the capital of Iran, with four answers" width="600" height="1304" loading="lazy"><p>Pick from four answers</p></li>
+        <li><img src="media/cq-result.webp" alt="Quiz results showing 9 out of 10 correct" width="600" height="1304" loading="lazy"><p>See how you did</p></li>
+        <li><img src="media/cq-stats.webp" alt="Statistics screen with total questions and accuracy" width="600" height="1304" loading="lazy"><p>Watch your accuracy climb</p></li>
+      </ul>
+    </section>
 
-      <!-- Wiki Near Me -->
-      <article class="card">
-        <h2>Wiki Near Me</h2>
-        <p>Discover Wikipedia articles about the places around you. Location
-          stays on your device and is only ever used to query Wikipedia's
-          public API — no analytics, no ads, no data collection.</p>
-        <div class="card-links">
-          <a class="secondary" href="https://github.com/dlevi326/WikiNearMe">GitHub</a>
+    <section class="app app-wnm" id="wiki-near-me" aria-labelledby="wnm-title">
+      <div class="lead">
+        <div class="copy">
+          <h2 id="wnm-title">Wiki Near Me</h2>
+          <p class="pitch">Find the story behind the places around you.</p>
+          <p>Wikipedia articles about the spots near you, on a map or in a list. Look around your own block, or search any city before you visit.</p>
+          <a class="badge" href="https://apps.apple.com/us/app/wiki-near-me-landmark-guide/id6757127746"><img src="media/app-store.svg" alt="Download Wiki Near Me on the App Store" width="180" height="60"></a>
+          <p class="fine">Free for iPhone. <a href="/WikiNearMe/">Privacy</a> <a href="https://github.com/dlevi326/WikiNearMe">Source code</a></p>
         </div>
-      </article>
+        <div class="phone">
+          <video poster="media/wnm-poster.webp" data-src="media/wnm.mp4" width="600" height="1304" muted loop playsinline preload="none" aria-label="Browsing places near the Eiffel Tower in Wiki Near Me"></video>
+          <button class="toggle" type="button" hidden>Pause</button>
+        </div>
+      </div>
+      <ul class="shots">
+        <li><img src="media/wnm-map.webp" alt="Map of Paris with 66 article pins around the Eiffel Tower" width="600" height="1304" loading="lazy"><p>See what's nearby</p></li>
+        <li><img src="media/wnm-detail.webp" alt="An article page for a landmark in Paris" width="600" height="1304" loading="lazy"><p>Read the story</p></li>
+        <li><img src="media/wnm-filters.webp" alt="Filters for search radius and minimum popularity" width="600" height="1304" loading="lazy"><p>Go wider, or only popular</p></li>
+      </ul>
     </section>
   </main>
 
   <footer>
     <p>&copy; 2026 David Levi</p>
+    <a href="https://github.com/dlevi326">GitHub</a>
   </footer>
+  <script src="site.js" defer></script>
 </body>
 </html>
