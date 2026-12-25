@@ -78,6 +78,10 @@ h1 {
 
 .jump img { width: 38px; border-radius: 22.5%; }
 
+.social { display: flex; gap: 1.5rem; margin-top: 1.5rem; font-size: 0.9375rem; }
+
+.social a { color: inherit; font-weight: 600; text-underline-offset: 4px; }
+
 .pair {
   --w: clamp(145px, 11.5vw, min(23svh, 215px));
   display: flex;
