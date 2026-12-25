@@ -56,30 +56,30 @@ a:focus-visible, button:focus-visible { outline: 3px solid currentColor; outline
   grid-template-columns: 1fr 1.1fr;
   align-items: center;
   gap: 2rem;
-  padding: 0 max(6vw, calc((100vw - 1400px) / 2));
+  padding: 0 max(6vw, calc((100vw - 1080px) / 2));
   overflow: clip;
 }
 
 h1 {
-  font-size: clamp(4rem, min(10vw, 21svh), 10.5rem);
+  font-size: clamp(3.5rem, min(6.6vw, 14svh), 7rem);
   font-weight: 800;
   letter-spacing: -0.055em;
   line-height: 0.86;
   margin-left: -0.05em;
 }
 
-.tagline { font-size: clamp(1.25rem, 1.9vw, 1.75rem); font-weight: 600; letter-spacing: -0.02em; margin-top: 1.75rem; }
+.tagline { font-size: clamp(1.125rem, 1.35vw, 1.3rem); font-weight: 600; letter-spacing: -0.01em; margin-top: 1.25rem; }
 
-.jump { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin-top: 2rem; }
+.jump { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin-top: 1.5rem; font-size: 0.9375rem; }
 
 .jump a { display: flex; align-items: center; gap: 0.75rem; color: inherit; font-weight: 600; text-decoration: none; }
 
 .jump a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
-.jump img { width: 48px; border-radius: 22.5%; }
+.jump img { width: 38px; border-radius: 22.5%; }
 
 .pair {
-  --w: min(16vw, 31svh, 300px);
+  --w: clamp(145px, 11.5vw, min(23svh, 215px));
   display: flex;
   flex-direction: row-reverse;
   justify-content: center;
@@ -90,7 +90,7 @@ h1 {
 .pair .phone:last-child { transform: translate(6%, 4%) rotate(-6deg); }
 
 .app {
-  --w: min(15.5vw, 32svh, 310px);
+  --w: clamp(145px, 11.5vw, min(24svh, 225px));
   position: relative;
   isolation: isolate;
   overflow: clip;
@@ -99,7 +99,7 @@ h1 {
   grid-template-columns: minmax(0, 1fr) calc(var(--w) * 2.5);
   align-items: center;
   gap: clamp(2rem, 5vw, 5.5rem);
-  padding: 0 max(6vw, calc((100vw - 1400px) / 2));
+  padding: 0 max(6vw, calc((100vw - 1080px) / 2));
   color: #fff;
   view-timeline: --screen;
 }
@@ -108,22 +108,22 @@ h1 {
 .wnm { background: var(--water); grid-template-columns: calc(var(--w) * 2.5) minmax(0, 1fr); }
 .wnm .copy { order: 1; }
 
-.name { display: flex; align-items: center; gap: 0.875rem; margin-bottom: 1.5rem; font-size: 1.25rem; font-weight: 700; }
-.name img { width: 56px; border-radius: 22.5%; }
+.name { display: flex; align-items: center; gap: 0.875rem; margin-bottom: 1.125rem; font-size: 1.0625rem; font-weight: 700; }
+.name img { width: 42px; border-radius: 22.5%; }
 
 h2 {
-  font-size: clamp(2.25rem, min(4.4vw, 8.5svh), 4.25rem);
+  font-size: clamp(1.875rem, min(3vw, 6svh), 2.875rem);
   font-weight: 800;
   letter-spacing: -0.04em;
   line-height: 1;
   text-wrap: balance;
 }
 
-.copy p:not(.name) { font-size: clamp(1.0625rem, 1.3vw, 1.25rem); max-width: 24em; margin-top: 1.25rem; text-wrap: pretty; }
+.copy p:not(.name) { font-size: 1.0625rem; max-width: 25em; margin-top: 1rem; text-wrap: balance; }
 
-.badge { display: inline-block; margin-top: 1.75rem; transition: transform 0.2s ease; }
+.badge { display: inline-block; margin-top: 1.375rem; transition: transform 0.2s ease; }
 .badge:hover { transform: scale(1.04); }
-.badge img { width: 165px; }
+.badge img { width: 138px; }
 
 .trio { position: relative; display: grid; justify-items: center; }
 .trio .phone { grid-area: 1 / 1; }
@@ -148,7 +148,7 @@ h2 {
   z-index: -1;
   inset: -2vw -6vw;
   color: var(--land-deep);
-  font-size: clamp(5rem, 11vw, 12rem);
+  font-size: clamp(4rem, 7.5vw, 8rem);
   font-weight: 800;
   letter-spacing: -0.05em;
   line-height: 0.88;
@@ -166,7 +166,7 @@ h2 {
   z-index: -1;
   left: 50%;
   top: 50%;
-  width: max(110vw, 1000px);
+  width: max(80vw, 900px);
   aspect-ratio: 1;
   transform: translate(-50%, -50%);
   background: repeating-radial-gradient(circle closest-side, transparent 0 11.6%, rgb(255 255 255 / 0.22) 11.7% 11.9%, transparent 12%);
@@ -179,9 +179,9 @@ h2 {
   right: 1.5rem;
   bottom: 1.5rem;
   z-index: 2;
-  padding: 0.6rem 1.1rem;
+  padding: 0.45rem 0.9rem;
   font: inherit;
-  font-size: 0.9375rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--ink);
   background: #fff;
@@ -208,20 +208,20 @@ footer a { color: inherit; text-underline-offset: 3px; }
 /* Narrow or portrait screens: text on top, phones running off the bottom edge. */
 @media (max-width: 760px), (max-aspect-ratio: 1) {
   .hero, .app, .wnm { grid-template-columns: 1fr; grid-template-rows: auto 1fr; align-items: start; padding: 9svh 1.5rem 0; gap: 4.5svh; }
-  h1 { font-size: min(25vw, 15svh); }
+  h1 { font-size: min(18vw, 11svh); }
   .tagline { margin-top: 1.25rem; }
   .jump { margin-top: 1.25rem; gap: 0.75rem 1.5rem; }
-  .jump img { width: 40px; }
-  .app { --w: min(54vw, 36svh); padding-top: 6svh; }
-  .pair { --w: min(48vw, 33svh); }
+  .jump img { width: 34px; }
+  .app { --w: min(42vw, 29svh); padding-top: 9svh; }
+  .pair { --w: min(38vw, 27svh); }
   .copy { text-align: center; }
   .wnm .copy { order: 0; }
-  .name { justify-content: center; margin-bottom: 1rem; font-size: 1.125rem; }
-  .name img { width: 44px; }
-  h2 { font-size: min(9.6vw, 5.2svh); }
-  .copy p:not(.name) { font-size: 1.0625rem; margin: 0.875rem auto 0; }
+  .name { justify-content: center; margin-bottom: 0.875rem; font-size: 1rem; }
+  .name img { width: 38px; }
+  h2 { font-size: min(7.4vw, 4.2svh); }
+  .copy p:not(.name) { font-size: 1rem; margin: 0.75rem auto 0; }
   .badge { margin-top: 1.25rem; }
-  .badge img { width: 150px; }
+  .badge img { width: 132px; }
   .cities { --fade: linear-gradient(transparent 45%, #000 70%); }
   .wnm .trio::before { --fade: linear-gradient(transparent 25%, #000 50%); }
   .toggle { right: 0.75rem; bottom: 0.75rem; }
